@@ -1,9 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: 'export',
-  basePath: '/test',
-  assetPrefix: '/test',
-  images: { unoptimized: true },
+  reactStrictMode: true,
+  transpilePackages: ['three'],
 };
-
 export default nextConfig;
